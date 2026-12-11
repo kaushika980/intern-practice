@@ -2,7 +2,7 @@
 
 - **Track:** Full Stack Development
 - **Internship starts:** December 2026
-- **GitHub:** @kaushika9890
+- **GitHub:** @kaushika980
 
 ## What I want to learn
 
